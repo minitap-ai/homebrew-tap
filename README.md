@@ -24,7 +24,7 @@ for the one-line installer.
 brew install minitap-ai/tap/ons
 ```
 
-`ons` also updates itself in the background; `brew upgrade ons` works too once a new formula lands here.
+A Homebrew-installed `ons` does not update itself: it tells you to run `brew upgrade ons`, which works once the new formula lands here.
 
 ## Available Casks
 
