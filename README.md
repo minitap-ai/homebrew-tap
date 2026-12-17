@@ -14,6 +14,18 @@ uv tool install minitest-cli
 See the [minitest-cli README](https://github.com/minitap-ai/minitest-cli#installation)
 for the one-line installer.
 
+## Available Formulae
+
+| Formula | Description |
+|---------|-------------|
+| `ons` | Onshore CLI: run code in EU microVM sandboxes ([onshore.sh](https://onshore.sh)) |
+
+```bash
+brew install minitap-ai/tap/ons
+```
+
+`ons` also updates itself in the background; `brew upgrade ons` works too once a new formula lands here.
+
 ## Available Casks
 
 | Cask | Description |
