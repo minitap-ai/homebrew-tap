@@ -18,13 +18,16 @@ for the one-line installer.
 
 | Formula | Description |
 |---------|-------------|
-| `ons` | Onshore CLI: run code in EU microVM sandboxes ([onshore.sh](https://onshore.sh)) |
+| `minitap` | Minitap CLI: run code in EU microVM sandboxes with `minitap machines` ([machines.minitap.ai](https://machines.minitap.ai)) |
+| `ons` | Former name of the Minitap Machines CLI, kept so existing installs can move to `minitap` |
 
 ```bash
-brew install minitap-ai/tap/ons
+brew install minitap-ai/tap/minitap
 ```
 
-A Homebrew-installed `ons` does not update itself: it tells you to run `brew upgrade ons`, which works once the new formula lands here.
+Coming from `ons`: `brew uninstall ons && brew install minitap-ai/tap/minitap` (the `minitap` formula installs `ons` too, so the two conflict).
+
+A Homebrew-installed `minitap` does not update itself: it tells you to run `brew upgrade minitap`, which works once the new formula lands here.
 
 ## Available Casks
 
