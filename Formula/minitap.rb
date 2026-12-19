@@ -1,29 +1,29 @@
 class Minitap < Formula
   desc "Minitap CLI: run code in EU microVM sandboxes with minitap machines"
   homepage "https://machines.minitap.ai"
-  version "0.2.15"
+  version "0.2.16"
   license "Apache-2.0"
   conflicts_with "ons", because: "minitap installs ons too"
 
   on_macos do
     on_arm do
-      url "https://get.minitap.ai/cli/minitap-0.2.15-aarch64-apple-darwin.tar.gz"
-      sha256 "679449f226826a5ec93c4c2fff18a1c91ced656a20195f77c7ab0c103358050e"
+      url "https://get.minitap.ai/cli/minitap-0.2.16-aarch64-apple-darwin.tar.gz"
+      sha256 "a0276839c3daf390d73af0a9123406e3754c15ddc98c7a344f3be513b7460c1e"
     end
     on_intel do
-      url "https://get.minitap.ai/cli/minitap-0.2.15-x86_64-apple-darwin.tar.gz"
-      sha256 "429eebd0449ef08db58781237420c265536fecd8688b9f2b234b65548566b1ba"
+      url "https://get.minitap.ai/cli/minitap-0.2.16-x86_64-apple-darwin.tar.gz"
+      sha256 "5a86771ca181ea2b6438dbe1b37d200b8f926a38ba3c776359496425808c9506"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.minitap.ai/cli/minitap-0.2.15-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "56f93e1b5c148292412ca5b7cfb7d0be08367e4387c57c52256af74108927b9c"
+      url "https://get.minitap.ai/cli/minitap-0.2.16-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4354c57b297877e9c0d8b426714b98eec5153daef7d8806705c2f5f9d03fb2ae"
     end
     on_intel do
-      url "https://get.minitap.ai/cli/minitap-0.2.15-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "18670f6a15e66233a95bb1aadb7725d2336e17ce728ddc162247ca66006b39b7"
+      url "https://get.minitap.ai/cli/minitap-0.2.16-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "528d554b46b844ad340f456ea86d24794c77241d12c4543e7b285a09e837c18b"
     end
   end
 
