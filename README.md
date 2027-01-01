@@ -34,3 +34,4 @@ A Homebrew-installed `minitap` does not update itself: it tells you to run `brew
 | Cask | Description |
 |------|-------------|
 | `minitest-connector` | Lets Minitest test devices reach apps inside your private network |
+<!-- ONS-728 production MCP check -->
